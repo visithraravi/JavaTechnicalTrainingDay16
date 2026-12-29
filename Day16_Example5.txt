@@ -1,0 +1,19 @@
+//Example - O(n^2) - Quadratic time
+class Main
+{
+static void meth(int[] nums)
+{
+for(int i:nums)
+{
+for(int j:nums)
+{
+System.out.print("i = " + i + " | j = "+ j);
+}
+System.out.println();
+}
+}
+public static void main(String args[])
+{
+int nums[]={1,2,3,4,5};
+meth(nums);
+}}

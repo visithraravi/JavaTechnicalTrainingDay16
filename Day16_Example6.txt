@@ -1,0 +1,14 @@
+//Example - O(2^n) - Exponential time
+class Main
+{
+static int meth(int n)
+{
+if(n <= 1) return n;
+return meth(n-1)+meth(n-2);
+}
+public static void main(String args[])
+{
+System.out.println(meth(5));
+}}
+// We will Explore in dynamic programming
+//Algorithm

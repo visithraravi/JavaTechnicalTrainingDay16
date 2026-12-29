@@ -1,0 +1,13 @@
+class Main {
+static void meth( int num){
+  int cnt=0;
+  while(num>1){
+    num=num/2;
+    cnt++;
+    System.out.println("step"+cnt+"-> num ="+num);
+  }
+}
+    public static void main(String[] args) {
+        meth(16);
+    }
+}

@@ -1,0 +1,21 @@
+//Example - O(n log n) - Log-Linear time
+class Main
+{
+static void meth(int num)
+{
+for(int i = 1; i<=num;i++) // O(n) time complexity
+{
+int n=i;
+int cnt=0;
+while (n >= 1) // O(log n) time complexity
+{
+n = n / 2;
+cnt++;
+System.out.println("i = " + i + " | Step "+ cnt + " -> n = " + n);
+}
+}
+}
+public static void main(String args[])
+{
+meth(16);
+}}
